@@ -14,6 +14,8 @@ module.exports = {
     'import/extensions': 0,
     'prefer-destructuring': 0,
     'no-underscore-dangle': 0,
+    'indent': 2,
+    'linebreak-style': 'windows',
   },
   overrides: [
     {
